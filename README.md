@@ -28,10 +28,10 @@ All overall results below are calculated on the same held-out test set (445 revi
 ### Linguistic challenge subsets
 | Model | Contrastive Accuracy | Contrastive Macro F1 | Negation Accuracy | Negation Macro F1 |
 |---|---:|---:|---:|---:|
-| TF-IDF + Logistic Regression | 0.6111 | 0.6000 | 0.7326 | 0.6434 |
+| TF-IDF + Logistic Regression | **0.7778** | **0.7662** | 0.7442 | 0.6641 |
 | MiniLM + Logistic Regression | **0.7778** | **0.7662** | **0.8023** | **0.7574** |
 
-**Key finding:** MiniLM achieved higher Accuracy and Macro F1 than TF-IDF on the overall test set and both verified linguistic challenge subsets. The contrastive subset contains 18 verified examples and the negation subset contains 86 examples. Only four examples overlapped between the subsets, so no separate overlap performance result is reported.
+**Key finding:** MiniLM achieved higher Accuracy and Macro F1 than TF-IDF on the overall test set and the verified negation subset. Both models achieved identical Accuracy (0.7778) and Macro F1 (0.7662) on the verified contrastive subset. The contrastive subset contains 18 verified examples and the negation subset contains 86 examples. Only four examples overlapped between the subsets, so no separate overlap performance result is reported.
 
 ## Environment
 - **Execution environment:** Jupyter Notebook (not Google Colab)

@@ -22,7 +22,7 @@ All overall results below are calculated on the same held-out test set (445 revi
 ### Overall test-set performance
 | Model | Accuracy | Macro F1 |
 |---|---:|---:|
-| TF-IDF + Logistic Regression | 0.8157 | 0.8156 |
+| TF-IDF + Logistic Regression | 0.8202 | 0.8202 |
 | MiniLM + Logistic Regression | **0.8674** | **0.8673** |
 
 ### Linguistic challenge subsets

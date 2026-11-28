@@ -18,7 +18,7 @@ SIYAQ compares two sentiment classification approaches and evaluates how they ha
 
 | Model | Accuracy | Macro F1 |
 |---|---:|---:|
-| TF-IDF + Logistic Regression | 0.8202 | 0.8202 |
+| TF-IDF + Logistic Regression | 0.8157 | 0.8156 |
 | MiniLM + Logistic Regression | **0.8674** | **0.8673** |
 
 ### Linguistic Challenge Subsets

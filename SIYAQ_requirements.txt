@@ -1,0 +1,7 @@
+# SIYAQ - Jupyter Notebook dependencies
+# Install with: python -m pip install -r SIYAQ_requirements.txt
+pandas
+numpy
+matplotlib
+scikit-learn
+sentence-transformers
